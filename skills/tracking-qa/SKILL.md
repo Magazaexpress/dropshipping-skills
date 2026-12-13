@@ -9,6 +9,8 @@ description: Audit ecommerce analytics, UTMs, purchase deduplication and COD fun
 
 Event schema, sanitized event examples, attribution definitions and store lifecycle. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Draw steps from ad click to landing, cart, checkout, order, confirmation, dispatch, delivery, payment and refund. Assign a source of truth and unique key to each step.

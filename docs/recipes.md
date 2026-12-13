@@ -6,7 +6,7 @@ Use each skill name with a slash in Claude Code or a dollar sign in Codex. Paste
 
 **winning-product-finder → trend-check → review-miner → competitor-map**
 
-> I sell in Morocco. Search for small, easy-to-demonstrate home organization products priced at 150–300 MAD. Use Arabic and French queries. Show a bad candidate too. Provide dated evidence, source independence, landed-cost unknowns and a reason to reject each idea.
+> I sell in [country]. Search for small, easy-to-demonstrate home organization products priced at $15–$30. Use local-language queries. Show a bad candidate too. Provide dated evidence, source independence, landed-cost unknowns and a reason to reject each idea.
 
 Save [evidence](../templates/evidence.csv). If live browsing is unavailable, collect actual links first. Do not rank imagined sales.
 
@@ -14,7 +14,7 @@ Save [evidence](../templates/evidence.csv). If live browsing is unavailable, col
 
 **supplier-check → unit-economics → offer-builder**
 
-> Compare the attached anonymized quotes at the same quantity. List missing shipping terms. Calculate the highest acquisition cost that leaves 20 MAD contribution per placed order. Show how the result changes if delivery falls ten percentage points and all other assumptions are stated.
+> Compare the attached anonymized quotes at the same quantity. List missing shipping terms. Calculate the highest acquisition cost that leaves $2 contribution per placed order. Show how the result changes if delivery falls ten percentage points and all other assumptions are stated.
 
 Attach [supplier rows](../templates/suppliers.csv) and a copy of the [cohort file](../examples/cohorts.csv) with your own values. Keep real business files in a private workspace.
 

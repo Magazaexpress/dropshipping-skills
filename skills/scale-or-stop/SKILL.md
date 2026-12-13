@@ -9,6 +9,8 @@ description: Analyze paid ecommerce campaigns and decide whether to pause, itera
 
 Comparable mature order cohorts, spend, inventory, channel, creative IDs and risk ceiling. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Align attribution dates, payment types, currencies and refund windows. Separate unresolved shipments. For each cohort compute collected sales less fulfillment, product loss, fees and ads.

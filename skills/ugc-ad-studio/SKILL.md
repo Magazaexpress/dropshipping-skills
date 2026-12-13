@@ -9,6 +9,8 @@ description: Write original short-form UGC ad scripts, hooks, shot lists and cre
 
 Approved angle, audience language, product sample facts, rights-cleared assets and duration. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Separate demonstrable inputs from desired outcomes. Choose one visible action that proves a feature on camera. If proof is unavailable, describe the shot still needed.

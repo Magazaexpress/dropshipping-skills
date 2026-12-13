@@ -9,6 +9,8 @@ description: Run a complete dropshipping launch or resume an ecommerce project a
 
 A seller gives a market, budget and product or asks where to start. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Record country, language, currency, buyer, payment type, channel, inventory model and maximum test loss. Mark missing facts. Start at the earliest unresolved decision.
@@ -24,4 +26,4 @@ Separate observations, assumptions and unknowns. For external facts include sour
 
 ## Example
 
-> Plan a first COD launch in Morocco with a 1,500 MAD test ceiling. Identify the first blocker.
+> Plan a first COD launch in my market with a $150 test ceiling. Identify the first blocker.

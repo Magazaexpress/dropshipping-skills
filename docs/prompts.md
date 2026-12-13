@@ -6,13 +6,13 @@ Use the Claude Code slash command or the Codex dollar command, followed by the e
 
 Claude Code `/dropshipping` · Codex `$dropshipping`
 
-> Plan a first COD launch in Morocco with a 1,500 MAD test ceiling. Identify the first blocker.
+> Plan a first COD launch in my market with a $150 test ceiling. Identify the first blocker.
 
 ### 2. [winning-product-finder](../skills/winning-product-finder/SKILL.md)
 
 Claude Code `/winning-product-finder` · Codex `$winning-product-finder`
 
-> Find three travel accessories for France under €35 and explain what would disqualify each.
+> Find three travel accessories for France under $35 and explain what would disqualify each.
 
 ### 3. [trend-check](../skills/trend-check/SKILL.md)
 
@@ -36,7 +36,7 @@ Claude Code `/competitor-map` · Codex `$competitor-map`
 
 Claude Code `/supplier-check` · Codex `$supplier-check`
 
-> Compare two quotes for a foldable stand shipped to Casablanca. Draft a sample request.
+> Compare two quotes for a foldable stand shipped to my target city. Draft a sample request.
 
 ### 7. [unit-economics](../skills/unit-economics/SKILL.md)
 
@@ -72,13 +72,13 @@ Claude Code `/ugc-ad-studio` · Codex `$ugc-ad-studio`
 
 Claude Code `/meta-ads` · Codex `$meta-ads`
 
-> Plan a 600 MAD Meta test with two creatives for a COD pouch. Keep the account untouched.
+> Plan a $60 Meta test with two creatives for a COD pouch. Keep the account untouched.
 
 ### 13. [tiktok-ads](../skills/tiktok-ads/SKILL.md)
 
 Claude Code `/tiktok-ads` · Codex `$tiktok-ads`
 
-> Test three opening shots for a folding desk stand with a fixed €90 total cap.
+> Test three opening shots for a folding desk stand with a fixed $90 total cap.
 
 ### 14. [google-shopping](../skills/google-shopping/SKILL.md)
 

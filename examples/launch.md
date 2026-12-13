@@ -1,4 +1,6 @@
-# Worked example • A cable pouch in Morocco
+# Worked example • A $20 cable pouch (USD)
+
+This example uses US dollars throughout. Replace prices, currency, languages and delivery terms for your market. The French and Darija drafts show localization with currency placeholders.
 
 All products, numbers, quotes and buyer situations below are fictional. Use this as a rehearsal. No market research or ad performance is claimed.
 
@@ -28,7 +30,7 @@ For the copy exercise only, assume the sample fits those three items and has sep
 
 | Mobile section | Draft or production note |
 |---|---|
-| Offer | Une pochette pour votre chargeur et vos deux câbles · 200 MAD, livraison incluse |
+| Offer | Une pochette pour votre chargeur et vos deux câbles · [montant et devise], livraison incluse |
 | Problem | Vous cherchez encore votre câble au fond du sac ? |
 | Demonstration | Show all three items entering the pouch in real time |
 | Specifications | Insert measured internal dimensions and show exactly which charger was tested |
@@ -39,7 +41,7 @@ CTA — **Commander la pochette**. Keep checkout blocked until dimensions, deliv
 
 ## 04 · Draft a controlled ad test
 
-Illustrative ceiling of 600 MAD across two Meta creatives. The separate cohorts in the calculator are much larger teaching examples. Do not treat them as the results of this test.
+Illustrative ceiling of $60 across two Meta creatives. The separate cohorts in the calculator are much larger teaching examples. Do not treat them as the results of this test.
 
 | Time | Control | Challenger |
 |---|---|---|
@@ -56,19 +58,23 @@ Illustrative ceiling of 600 MAD across two Meta creatives. The separate cohorts 
 
 **Shopping draft** — Pochette de rangement pour chargeur et câbles, [couleur vérifiée]. Hold until real variant, inventory, price, image and destination agree. Do not submit the placeholder.
 
-Keep offer, market, landing page and audience constant. Plan a maximum of 300 MAD per variant. Stop at the agreed cap or on broken tracking. Compare mature contribution before increasing spend. A small sample may be inconclusive. Never assume a winning hook from clicks alone.
+Keep offer, market, landing page and audience constant. Plan a maximum of $30 per variant. Stop at the agreed cap or on broken tracking. Compare mature contribution before increasing spend. A small sample may be inconclusive. Never assume a winning hook from clicks alone.
 
 ## 05 · Trace a test order
 
 Use a synthetic ID such as TEST-01. Carry a nonpersonal campaign tag such as `utm_source=meta&utm_medium=paid_social&utm_campaign=pouch_ma&utm_content=bag_a`. Verify that refreshing the order page does not duplicate an order. A COD submission has no collected revenue yet.
 
+**English confirmation draft**
+
+> Please confirm your pouch order for $20 USD including delivery, payable on arrival. Reply 1 to confirm, 2 to change or 3 to cancel.
+
 **French confirmation draft**
 
-> Bonjour, souhaitez-vous confirmer votre commande de la pochette à 200 MAD, livraison incluse, à régler à la réception ? Répondez 1 pour confirmer, 2 pour modifier ou 3 pour annuler.
+> Bonjour, souhaitez-vous confirmer votre commande de la pochette à [montant et devise], livraison incluse, à régler à la réception ? Répondez 1 pour confirmer, 2 pour modifier ou 3 pour annuler.
 
 **Moroccan Darija draft**
 
-> سلام، واش نأكدو ليك طلب ديال البوشيط بـ 200 درهم والتوصيل داخل فالثمن؟ الخلاص ملي توصلك. جاوب بـ 1 للتأكيد، 2 للتعديل ولا 3 للإلغاء.
+> سلام، واش نأكدو ليك طلب ديال البوشيط بـ [المبلغ والعملة] والتوصيل داخل فالثمن؟ الخلاص ملي توصلك. جاوب بـ 1 للتأكيد، 2 للتعديل ولا 3 للإلغاء.
 
 After confirmation match the supplier acknowledgement to the variant. Check for a carrier pickup scan. Escalate missed cutoffs. Reconcile carrier collection to remittance and separate refusals from returns after delivery. Hold marketing during an open complaint.
 
@@ -76,15 +82,15 @@ After confirmation match the supplier acknowledgement to the variant. Check for 
 
 Run the [sample CSV](cohorts.csv) using the [model guide](../skills/unit-economics/references/model.md). The scenarios illustrate different assumptions. They cannot establish which payment method causes better results.
 
-| Metric in MAD unless noted | COD | Prepaid | COD downside |
+| Metric in USD unless noted | COD | Prepaid | COD downside |
 |---|---:|---:|---:|
 | Placed / shipped / delivered / kept | 100 / 90 / 55 / 50 | 100 / 100 / 99 / 95 | 100 / 90 / 45 / 40 |
 | Placed ROAS | 4.00× | 3.20× | 3.64× |
-| Kept sales | 10,000 | 19,000 | 8,000 |
-| Variable cost before ads | 7,900 | 11,125 | 7,330 |
-| Ad spend | 5,000 | 6,250 | 5,500 |
-| Break-even CPA | 21 | 78.75 | 6.70 |
-| Actual CPA | 50 | 62.50 | 55 |
-| Contribution after ads | −2,900 | +1,625 | −4,830 |
+| Kept sales | 1,000 | 1,900 | 800 |
+| Variable cost before ads | 790 | 1,112.50 | 733 |
+| Ad spend | 500 | 625 | 550 |
+| Break-even CPA | 2.10 | 7.88 | 0.67 |
+| Actual CPA | 5.00 | 6.25 | 5.50 |
+| Contribution after ads | −290 | +162.50 | −483 |
 
-**Decision** — Pause the fictional COD expansion. Investigate 35 failed deliveries and audit the 5 post-delivery returns separately. At these costs a 50 MAD CPA exceeds the 21 MAD ceiling. For prepaid, verify settlement, overhead, stock and another comparable cohort before recommending a larger cap.
+**Decision** — Pause the fictional COD expansion. Investigate 35 failed deliveries and audit the 5 post-delivery returns separately. At these costs a $5 CPA exceeds the $2.10 ceiling. For prepaid, verify settlement, overhead, stock and another comparable cohort before recommending a larger cap.

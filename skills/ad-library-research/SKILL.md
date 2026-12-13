@@ -9,6 +9,8 @@ description: Research competitor ads and creative patterns in Meta Ad Library, T
 
 Product synonyms, market, language, channel and observation window. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Use accessible public libraries or supplied examples. Record country, search term, date, advertiser, ad URL or ID, format and visible status. If unavailable, return exact searches and an empty observation sheet.

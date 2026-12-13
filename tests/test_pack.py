@@ -74,8 +74,18 @@ class Economics(unittest.TestCase):
 
     def test_examples(self):
         rows = read(CSV)
-        self.assertEqual([r["contribution"] for r in rows], ["-2900.00", "1625.00", "-4830.00"])
-        self.assertEqual([r["break_even_cpa"] for r in rows], ["21.00", "78.75", "6.70"])
+        self.assertEqual([r["contribution"] for r in rows], ["-290.00", "162.50", "-483.00"])
+        self.assertEqual([r["break_even_cpa"] for r in rows], ["2.10", "7.88", "0.67"])
+
+    def test_currencies(self):
+        self.assertEqual(self.row["currency"], "USD")
+        for code, value in [("jpy", "-290"), ("MAD", "-290.00"), ("KWD", "-290.000"), ("CLF", "-290.0000")]:
+            result = score(dict(self.row, currency=code))
+            self.assertEqual(result["currency"], code.upper())
+            self.assertEqual(result["contribution"], value)
+            self.assertEqual(result["placed_roas"], "4.00")
+        with self.assertRaises(ValueError):
+            score(dict(self.row, currency="ZZZ"))
 
     def test_invalid(self):
         for field, value in [("ads", "NaN"), ("ads", "-1"), ("price", "inf"),
@@ -87,13 +97,13 @@ class Economics(unittest.TestCase):
     def test_zero_spend(self):
         r = score(dict(self.row, ads="0"))
         self.assertIsNone(r["placed_roas"])
-        self.assertEqual(r["contribution"], "2100.00")
+        self.assertEqual(r["contribution"], "210.00")
 
     def test_recovery(self):
         lost = score(dict(self.row, recovered="0"))
-        self.assertEqual(lost["contribution"], "-5700.00")
-        self.assertEqual(lost["break_even_cpa"], "-7.00")
+        self.assertEqual(lost["contribution"], "-570.00")
+        self.assertEqual(lost["break_even_cpa"], "-0.70")
 
     def test_all_cancelled(self):
         r = score(dict(self.row, shipped="0", delivered="0", returned="0", recovered="0"))
-        self.assertEqual(r["contribution"], "-5200.00")
+        self.assertEqual(r["contribution"], "-520.00")

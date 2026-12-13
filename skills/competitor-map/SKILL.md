@@ -9,6 +9,8 @@ description: Compare ecommerce competitors, delivered prices, bundles, guarantee
 
 Three or more comparable offers or a market and buyer segment to research. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Choose two direct sellers and one substitute. Record dated URLs, variant, units, currency, delivery destination and availability. Mark inaccessible fields unknown.

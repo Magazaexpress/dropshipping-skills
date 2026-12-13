@@ -4,16 +4,18 @@
 
 [Download ZIP](https://github.com/Magazaexpress/dropshipping-skills/archive/refs/heads/main.zip) · [Install](#install) · [Browse skills](#skill-directory) · [20 prompts](docs/prompts.md) · [Full example](examples/launch.md) · [Contribute](CONTRIBUTING.md)
 
+**Worldwide currency support** · USD ($) by default. Choose from 165 ISO currency codes in the offline calculator or use a different code for each CSV cohort. Changing the currency changes formatting only. Enter all costs and revenue in the chosen unit. No exchange rates are fetched.
+
 ### Which campaign would you keep?
 
-In this fictional example, 100 orders at 200 MAD look like 20,000 MAD in sales. Only 50 stay with buyers. After dispatch, failed delivery, returns, product costs, fees and ads, the campaign loses 2,900 MAD.
+In this fictional USD example, 100 orders at $20 look like $2,000 in sales. Only 50 stay with buyers. After dispatch, failed delivery, returns, product costs, fees and ads, the campaign loses $290.
 
-![Offline calculator showing a fictional COD campaign with 4x placed ROAS and negative 2,900 MAD contribution](docs/preview.png)
+![Offline calculator showing a fictional COD campaign with 4x placed ROAS and negative $290 contribution](docs/preview.png)
 
 | Fictional campaign | Placed ROAS | Kept orders | Contribution after ads |
 |---|---:|---:|---:|
-| Cash on delivery | 4.00× | 50/100 | −2,900 MAD |
-| Prepaid | 3.20× | 95/100 | +1,625 MAD |
+| Cash on delivery | 4.00× | 50/100 | −$290 |
+| Prepaid | 3.20× | 95/100 | +$162.50 |
 
 **Try it in 30 seconds.** Download and extract the ZIP, open [calculator.html](calculator.html) in a browser, then switch between COD and Prepaid. Change delivery counts or ad spend. It runs offline without an account. These scenarios have different costs and delivery outcomes. Payment method alone does not explain the difference.
 
@@ -44,8 +46,8 @@ Start a fresh agent session in the target project. Try one of these prompts.
 **Claude Code**
 
 ```text
-/winning-product-finder Find three small home organization products for Morocco.
-Use French and Arabic queries, a 150–300 MAD selling price, and cash on delivery.
+/winning-product-finder Find three small home organization products for my target country.
+Use local-language queries, a $15–$30 selling price, and cash on delivery.
 Show dated sources, the biggest objection and one reason to reject each idea.
 If you cannot browse, give me the exact searches instead.
 ```
@@ -53,7 +55,7 @@ If you cannot browse, give me the exact searches instead.
 **Codex**
 
 ```text
-$dropshipping I have a travel pouch and a 600 MAD ad test ceiling.
+$dropshipping I have a travel pouch and a $60 ad test ceiling.
 Check missing evidence, model returns, then draft a mobile product page,
 two Meta ad variants and a COD confirmation flow. Drafts only.
 ```
@@ -110,7 +112,7 @@ The ad skills prepare research, shot lists, copy, experiment caps and measuremen
 
 ## Run a complete example
 
-Follow a [fictional Moroccan cable pouch launch](examples/launch.md) from Arabic and French shopping queries to supplier sampling, two video hooks, a mobile page, localized confirmation messages and a decision about ad spend.
+Follow a [fictional USD cable pouch launch](examples/launch.md) from multilingual shopping queries to supplier sampling, two video hooks, a mobile page, localized confirmation messages and a decision about ad spend.
 
 For the CLI, run these commands from the downloaded repository folder.
 
@@ -120,7 +122,7 @@ python skills/unit-economics/scripts/score.py examples/cohorts.csv --json
 python -m unittest discover -s tests -v
 ```
 
-The [calculation guide](skills/unit-economics/references/model.md) explains every field. Use one settled cohort per row. The calculator estimates contribution before overhead and taxes. It assumes fixed-price orders and full refunds. Keep real data in a private workspace.
+The [calculation guide](skills/unit-economics/references/model.md) explains every field. Use one settled cohort per row. The CLI requires the currency code in each row, such as USD, EUR, MAD, INR or JPY. The calculator estimates contribution before overhead and taxes. It assumes fixed-price orders and full refunds. Keep real data in a private workspace.
 
 ## Copyable resources
 

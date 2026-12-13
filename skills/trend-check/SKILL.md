@@ -9,6 +9,8 @@ description: Separate seasonal spikes, viral attention and persistent shopping i
 
 Product synonyms, market, comparison item and available historical data. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Compare equivalent windows in one region using a shared baseline. Use 90 days for momentum and a year or longer for seasonality when available. Avoid comparing index numbers from separately normalized charts.

@@ -9,6 +9,8 @@ description: Manage supplier dispatch checks, shipping delays, stock mismatches 
 
 Anonymized order statuses, supplier SLA, cutoff, carrier events and time zone. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Join orders, line items, supplier acknowledgements and tracking by stable IDs. Handle split shipments and duplicate updates. A printed label alone does not establish carrier pickup.

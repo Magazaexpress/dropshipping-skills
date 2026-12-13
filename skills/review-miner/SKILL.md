@@ -9,6 +9,8 @@ description: Extract buyer objections, use cases and product defects from suppli
 
 Anonymized review text with product variant, date and source where available. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Remove duplicates and separate variant, shipping and seller complaints. Preserve original language alongside a translation where needed. Strip names, contact details and order IDs.

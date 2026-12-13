@@ -9,6 +9,8 @@ description: Draft consent-aware abandoned checkout, post-purchase, review and r
 
 Channel consent, purchase state, product use cycle, tone and approved offer. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Separate operational updates from promotional messages. Define eligible events, exclusions, frequency limit and suppression rules for each channel. If consent is unclear, hold promotional sends.

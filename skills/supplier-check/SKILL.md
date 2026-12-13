@@ -9,6 +9,8 @@ description: Evaluate dropshipping suppliers, sample quality, delivery promises 
 
 Comparable SKU specifications, destination, quote quantities and fulfillment method. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Normalize quotes by variant, quantity, currency, shipping terms and date. Separate freight, duty estimates, packing, per-order handling and setup costs. Flag missing terms rather than assuming zero.
@@ -24,4 +26,4 @@ Separate observations, assumptions and unknowns. For external facts include sour
 
 ## Example
 
-> Compare two quotes for a foldable stand shipped to Casablanca. Draft a sample request.
+> Compare two quotes for a foldable stand shipped to my target city. Draft a sample request.

@@ -9,6 +9,8 @@ description: Prepare Google Shopping product feeds and ecommerce search campaign
 
 Product data, storefront links, target country, currency, inventory source and budget. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Match stable IDs to variants. Check title, brand, image, condition, availability, price, currency and destination against the selected page. Never create identifiers that have not been assigned.

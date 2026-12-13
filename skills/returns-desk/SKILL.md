@@ -9,6 +9,8 @@ description: Triage dropshipping returns, refunds, damaged goods, replacements a
 
 Anonymized case, published terms, market, payment type and prior actions. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Check ordered versus received variant, issue date, delivery proof, item condition and previous resolutions. Ask only for necessary evidence. Flag policy or legal uncertainty for qualified review.

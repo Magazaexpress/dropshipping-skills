@@ -1,6 +1,6 @@
 # Seller brief
 
-- Country, language, currency and buyer situation
+- Country, language, currency code (USD by default for examples) and buyer situation
 - Store platform, sales channel and checkout method
 - Existing product, exclusions, selling range and maximum sample cost
 - Authorized data sources and date windows

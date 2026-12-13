@@ -9,6 +9,8 @@ description: Plan or audit a Shopify, WooCommerce or custom dropshipping storefr
 
 Verified product information, approved positioning, store platform, language and fulfillment policies. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Map the route from ad to product to cart to confirmation. Check variant IDs, quantities, stock source, currency and any price or shipping mismatch.

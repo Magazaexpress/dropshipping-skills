@@ -9,6 +9,8 @@ description: Discover potential winning products for a market from demand signal
 
 Target country, selling price range, audience, exclusions and available sources. Use available context first. Ask only for missing details that materially change the decision.
 
+Use the seller’s stated currency, including in localized copy. Default to USD ($) for unspecified examples. Confirm ambiguous amounts before comparing different markets. Keep currencies separate unless a dated exchange rate is supplied or verified.
+
 ## Workflow
 
 1. Use [the source guide](references/sources.md) for discovery links and the decision rubric. Start with five distinct buyer frustrations. Translate each into local shopping queries, including one generic alternative. Where available, compare dated search interest, independent retailer reviews and ad examples. Log source links, geography and observation windows.
@@ -24,4 +26,4 @@ Separate observations, assumptions and unknowns. For external facts include sour
 
 ## Example
 
-> Find three travel accessories for France under €35 and explain what would disqualify each.
+> Find three travel accessories for France under $35 and explain what would disqualify each.
