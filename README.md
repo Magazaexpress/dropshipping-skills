@@ -4,13 +4,13 @@ Built by **Ecomhelp**. If a skill helped you, [★ star the repository on GitHub
 
 **Find product ideas, check the numbers, draft ads and follow orders all the way to collected cash.** A collection of 20 open-source skills for ecommerce sellers working with prepaid and cash-on-delivery (COD) orders.
 
-[Download ZIP](https://github.com/Magazaexpress/dropshipping-skills/archive/refs/heads/main.zip) · [Install](#install) · [Browse skills](#skill-directory) · [20 prompts](docs/prompts.md) · [Full example](examples/launch.md) · [Contribute](CONTRIBUTING.md)
+[**Live demo**](https://ecomhelp-dropshipping-skills.vercel.app/) · [Download ZIP](https://github.com/Magazaexpress/dropshipping-skills/archive/refs/heads/main.zip) · [Install](#install) · [Browse skills](#skill-directory) · [20 prompts](docs/prompts.md) · [Full example](examples/launch.md) · [Contribute](CONTRIBUTING.md)
 
 **Worldwide currency support** · USD ($) by default. Choose from 165 ISO currency codes in the offline calculator or use a different code for each CSV cohort. Changing the currency changes formatting only. Enter all costs and revenue in the chosen unit. No exchange rates are fetched.
 
 ## Interactive skills demo
 
-[![Browse the skills demo, featuring an illustrated parcel filled with research, creative and analytics tools](docs/demo.jpg)](demo/index.html)
+[![Browse the skills demo, featuring an illustrated parcel filled with research, creative and analytics tools](docs/demo.jpg)](https://ecomhelp-dropshipping-skills.vercel.app/)
 
 Explore all 20 skills, switch between Claude Code and Codex prompts, and test shipping and returns in a USD case study. The demo combines advertised prices with editable fulfillment assumptions. No account or API key is required to explore it.
 
