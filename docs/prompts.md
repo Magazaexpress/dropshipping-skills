@@ -60,7 +60,7 @@ Claude Code `/storefront-builder` · Codex `$storefront-builder`
 
 Claude Code `/dropycash-landing-page` · Codex `$dropycash-landing-page`
 
-> Build an English, mobile-first landing page for a fictional three-tier organizer at $19.99 including shipping. Use six original scenes, editable copy and one simulated checkout. No live orders or invented reviews.
+> Build an English, mobile-first landing page for a fictional hard-bottom dog seat extender at $99.99 including shipping. Use six original scenes, editable copy and one simulated checkout. No live orders or invented reviews.
 
 [Try the interactive example](https://ecomhelp-dropshipping-skills.vercel.app/landing.html) · [Read the scene plan](../skills/dropycash-landing-page/references/example.md)
 

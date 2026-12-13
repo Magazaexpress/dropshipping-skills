@@ -25,4 +25,4 @@ Save a seller draft only when requested. Publishing a real campaign requires exp
 
 ## Example
 
-> Build a fictional English landing page for a clear three-tier rotating makeup organizer at $19.99 with shipping included. Use six original scenes, a product-only proof panel and a simulated checkout. Do not collect customer data.
+> Build a fictional English landing page for a hard-bottom dog seat extender at $99.99 with shipping included. Use six original scenes, a product-only proof panel and a simulated checkout. Do not collect customer data.

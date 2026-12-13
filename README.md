@@ -20,9 +20,9 @@ Explore all 21 skills, switch between Claude Code and Codex prompts, and test sh
 
 ### Build a six-section product landing page
 
-[![Preview of the $19.99 organizer landing page](docs/landing.jpg)](https://ecomhelp-dropshipping-skills.vercel.app/landing.html)
+[![Preview of the $99.99 dog seat extender landing page](docs/landing.jpg)](https://ecomhelp-dropshipping-skills.vercel.app/landing.html)
 
-[Open the $19.99 organizer example](https://ecomhelp-dropshipping-skills.vercel.app/landing.html) · [Read the skill](skills/dropycash-landing-page/SKILL.md) · [View the creative brief](skills/dropycash-landing-page/references/example.md)
+[Open the $99.99 dog seat extender example](https://ecomhelp-dropshipping-skills.vercel.app/landing.html) · [Read the skill](skills/dropycash-landing-page/SKILL.md) · [View the creative brief](skills/dropycash-landing-page/references/example.md)
 
 Use `/dropycash-landing-page` in Claude Code or `$dropycash-landing-page` in Codex. The skill adapts the DropyCash workflow for a standalone preview. It covers the offer, comparison, features, pack contents, usage with FAQ and a closing demonstration. Both calls to action lead to one simulated checkout. The sample uses fictional details and AI imagery. It takes no orders.
 

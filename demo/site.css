@@ -114,3 +114,10 @@ form{gap:14px}form input{padding:12px}label{display:flex;flex-direction:column;j
 .actions{font-size:16px}.btn{gap:10px}.detail{gap:12px}#count{font-size:15px;min-width:auto}
 }
 @media(max-width:359px){.brand{font-size:17px}.gh{font-size:14px}.switch button{padding:9px;font-size:15px}}
+
+.story figure img{border-radius:18px}
+.lpShot{display:block;background:#342015;border-radius:18px;overflow:hidden;text-decoration:none;margin:28px auto 0;max-width:960px}
+.lpShot img,.lpShot picture{display:block;width:100%;height:auto}
+.lpShot span{display:block;color:white;text-align:center;font-weight:700;padding:16px}
+.lpShot:hover span,.lpShot:focus-visible span{background:#9d3819}
+@media(max-width:640px){.lpShot{max-width:390px}.lpShot span{font-size:15px}}

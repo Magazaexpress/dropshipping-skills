@@ -96,16 +96,22 @@ function calculate(){
   const cost=num('#cost')+(local?num('#freight')/8:0)
   const kept=local?8-refused:1
   const units=kept+(local?num('#lost'):0)
-  const total=(num('#price')-num('#fee'))*kept-cost*units
-  $('#amount').textContent=money(total/(local?8:1))
-  $('#caption').textContent=(total<0?'Loss before ads':'Available before ads')+(local?' per placed order':' per delivered order')
-  $('#explanation').textContent=local?kept+' of 8 delivered. '+money(total)+' remains across the batch before ads and other expenses.':'Assumes one successful delivery. Include failed orders separately before budgeting per placed order.'
-  $('#formula').textContent=money(kept*num('#price'))+' collected − '+money(cost*units)+' in product costs − '+money(num('#fee')*kept)+' in fees.'
+  const orders=local?8:1
+  const sales=num('#price')*kept
+  const expenses=(num('#fee')+num('#reserve'))*kept+cost*units
+  const ads=num('#ads')*orders
+  const total=sales-expenses-ads
+  const room=(sales-expenses)/orders
+  $('#amount').textContent=money(total/orders)
+  $('#caption').textContent=(total<0?'Loss':'Contribution')+' after ads per '+(local?'placed':'delivered')+' order'
+  $('#explanation').textContent=(local?kept+' of 8 delivered. ':'Assumes one successful delivery. ')+(sales?'Margin '+(total/sales*100).toFixed(1)+'%. ':'')+(room>=0?'Break-even ad spend is '+money(room)+' per order.':'Costs exceed sales even without ads.')
+  $('#formula').textContent=money(sales)+' collected − '+money(expenses)+' in costs and reserves − '+money(ads)+' in ads = '+money(total)+' before tax and overhead.'
+
 }
 function setRoute(value){
   local=value==='local'
   $('#model').reset()
-  $('#fee').value=local?5:9
+  $('#fee').value=local?15:27
   all('[data-route]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.route===value))
   for(const s of ['local','platform']) all('.'+s).forEach(e=>{
     e.hidden=s!==value

@@ -11,7 +11,7 @@ document.querySelector('#sample').addEventListener('click',()=>{
 function review(){
   if(!form.reportValidity()) return
   form.reset()
-  message.textContent='Preview complete. One organizer, $19.99 USD with shipping included. No order was placed.'
+  message.textContent='Preview complete. One seat extender, $99.99 USD with shipping included. No order was placed.'
 }
 form.addEventListener('submit',event=>{event.preventDefault();review()})
 document.querySelector('#review').addEventListener('click',review)

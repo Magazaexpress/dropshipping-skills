@@ -138,7 +138,7 @@ const library = [
       "Test at 360 and 390 pixels and on desktop. Check all six images, both buttons, FAQ expansion, offer math, visible field labels, keyboard access and horizontal overflow. Test invalid inputs only in an isolated simulation. Never place a test order on a real store."
     ],
     "output": "An interactive preview, six-scene copy and image plan, evidence gaps, offer breakdown, and a list of checks actually performed. State whether checkout is simulated, mounted by DropyCash, or still unverified.",
-    "example": "Build a fictional English landing page for a clear three-tier rotating makeup organizer at $19.99 with shipping included. Use six original scenes, a product-only proof panel and a simulated checkout. Do not collect customer data."
+    "example": "Build a fictional English landing page for a hard-bottom dog seat extender at $99.99 with shipping included. Use six original scenes, a product-only proof panel and a simulated checkout. Do not collect customer data."
   },
   {
     "id": "ad-library-research",

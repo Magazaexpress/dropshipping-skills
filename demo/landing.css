@@ -64,3 +64,7 @@ figure img{flex:1;object-fit:cover}
 .use>img{object-position:60% 50%}
 }
 @media(max-width:365px){ul{font-size:13px;gap:7px}.offer{font-size:13px}header{font-size:13px}}
+
+.cover h1{top:2.6%;font-size:clamp(30px,7vw,49px)}
+.cover{container-type:inline-size}
+.cover h1{font-size:8.7cqw}

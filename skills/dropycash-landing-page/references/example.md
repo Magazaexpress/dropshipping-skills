@@ -1,19 +1,19 @@
-# Reproduce the organizer demo
+# Reproduce the dog seat extender demo
 
 [Open the English example](https://ecomhelp-dropshipping-skills.vercel.app/landing.html) · [View the source](https://github.com/Magazaexpress/dropshipping-skills/blob/main/demo/landing.html)
 
 ## Fictional brief
 
-A shopper loses small cosmetics behind taller bottles on a crowded vanity. Demonstrate sorting items into three visible levels with brush slots on top. A single clear organizer costs $19.99 including shipping. Cosmetics are styling props. Cash on delivery is simulated.
+Show a dog resting in a parked SUV. The fictional Trailside Seat Extender costs $99.99 shipped. Demonstrate the footprint without promising universal fit, a load rating or crash protection. Cash on delivery is simulated.
 
 ## Scene plan
 
-1. Hero — Show a sunlit vanity, introduce one organizer and link to the order preview.
-2. Comparison — Compare loose items with sorted storage. Do not claim a measured space saving.
-3. Feature — Frame the upper compartments and explain how they separate brushes.
-4. Evidence — Show the empty organizer and specify what the pack excludes.
-5. Use — Illustrate placing a brush. Give three steps and answer practical questions.
-6. Closing — Show the organized vanity from wider back. No real reviews are available. Show the result instead of a rating.
+1. Hero — Show the dog on the platform at a trailhead and link to checkout.
+2. Comparison — Show the same bench with and without the platform.
+3. Feature — Focus on the quilted fabric and contrasting edge.
+4. Evidence — Isolate the extender and describe what comes with it.
+5. Use — Show a strap, explain fit checks and answer common questions.
+6. Closing — Show the resting dog at sunset and repeat the offer.
 
 ## Run safely
 
