@@ -6,7 +6,7 @@ const repo='https://github.com/Magazaexpress/dropshipping-skills'
 const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 for(const g of groups) $('#category').add(new Option(g,g))
 for(const [i,item] of library.entries()){
-  const group=groups[i===0?0:i<6?1:i<9?2:i<15?3:4]
+  const group=groups[i===0?0:i<6?1:i<10?2:i<16?3:4]
   const card=document.createElement('details')
   card.id='skill-'+item.id
   card.dataset.group=group
@@ -17,6 +17,13 @@ for(const [i,item] of library.entries()){
   <div><b>What the agent does with your inputs</b><ol>${item.steps.map(s=>'<li>'+escapeText(s)+'</li>').join('')}</ol>
   <pre id="prompt-${item.id}"></pre>
   <div class="actions"><button class="btn" data-copy="prompt-${item.id}">Copy prompt</button><button class="change"></button></div></div></div>`
+  if(item.id==='dropycash-landing-page'){
+    const example=document.createElement('a')
+    example.href='landing.html'
+    example.textContent='Open landing page example →'
+    example.className='btn'
+    card.querySelector('.detail > div').append(document.createElement('p'),example)
+  }
   $('#list').append(card)
 }
 function setAgent(value){
@@ -39,7 +46,7 @@ function filter(){
     d.hidden=!!((group && group!==d.dataset.group)||![item.id,item.name,item.description,item.example].join(' ').toLowerCase().includes(term))
     if(!d.hidden) count++
   })
-  $('#count').textContent=count+' of 20'
+  $('#count').textContent=count+' of '+library.length
 }
 $('#search').oninput=filter
 $('#category').onchange=filter

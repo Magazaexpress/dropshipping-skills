@@ -93,6 +93,7 @@ form input{display:block;width:100%;font-size:20px;margin-top:6px}
 .script ol{padding:0}
 .script li{grid-template-columns:120px 1fr}
 [hidden]{display:none!important}
+@media(max-width:1080px){nav{order:3;width:100%;justify-content:space-between;gap:12px}}
 @media(max-width:960px){
 body{font-size:17px}header{gap:15px}nav{gap:16px}
 .mast{padding:55px 0 82px}.actions{gap:17px}.btn{padding:14px 19px}
@@ -100,7 +101,7 @@ body{font-size:17px}header{gap:15px}nav{gap:16px}
 .detail{grid-template-columns:1fr}summary{gap:16px}.tools input{min-width:170px}
 }
 @media(max-width:760px){
-nav{order:3;width:100%;justify-content:space-between;padding-top:12px}
+nav{order:3;width:100%;justify-content:space-between;padding-top:12px;gap:8px;font-size:15px}
 header,footer{padding:20px 0}.brand{font-size:20px;gap:6px}.brand img{width:25px;height:25px}.gh{font-size:16px;gap:5px}.gh img{width:20px;height:20px}
 .mast,.story,.split{grid-template-columns:100%;gap:36px}
 .mast{padding:38px 0 60px}.art,figure{max-width:460px;margin:auto}

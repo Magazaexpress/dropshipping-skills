@@ -24,7 +24,7 @@ class Pack(unittest.TestCase):
 
     def test_entries(self):
         files = list((ROOT / "skills").glob("*/SKILL.md"))
-        self.assertEqual(len(files), 20)
+        self.assertEqual(len(files), 21)
         descriptions = set()
         for file in files:
             text = file.read_text(encoding="utf8")
@@ -48,7 +48,7 @@ class Pack(unittest.TestCase):
         self.assertEqual(install(self.project), 0)
         for host in [".agents", ".claude"]:
             folder = self.project / host / "skills"
-            self.assertEqual(len(list(folder.glob("*/SKILL.md"))), 20)
+            self.assertEqual(len(list(folder.glob("*/SKILL.md"))), 21)
             data = subprocess.check_output([sys.executable, str(folder / "unit-economics/scripts/score.py"),
                                             str(CSV), "--json"], cwd=self.project)
             self.assertEqual(json.loads(data), read(CSV))

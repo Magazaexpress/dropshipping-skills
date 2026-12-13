@@ -2,9 +2,9 @@
 
 Built by **Ecomhelp**. If a skill helped you, [★ star the repository on GitHub](https://github.com/Magazaexpress/dropshipping-skills) to help other sellers discover it.
 
-**Find product ideas, check the numbers, draft ads and follow orders all the way to collected cash.** A collection of 20 open-source skills for ecommerce sellers working with prepaid and cash-on-delivery (COD) orders.
+**Find product ideas, check the numbers, draft ads and follow orders all the way to collected cash.** A collection of 21 open-source skills for ecommerce sellers working with prepaid and cash-on-delivery (COD) orders.
 
-[**Live demo**](https://ecomhelp-dropshipping-skills.vercel.app/) · [Download ZIP](https://github.com/Magazaexpress/dropshipping-skills/archive/refs/heads/main.zip) · [Install](#install) · [Browse skills](#skill-directory) · [20 prompts](docs/prompts.md) · [Full example](examples/launch.md) · [Contribute](CONTRIBUTING.md)
+[**Live demo**](https://ecomhelp-dropshipping-skills.vercel.app/) · [Download ZIP](https://github.com/Magazaexpress/dropshipping-skills/archive/refs/heads/main.zip) · [Install](#install) · [Browse skills](#skill-directory) · [21 prompts](docs/prompts.md) · [Full example](examples/launch.md) · [Contribute](CONTRIBUTING.md)
 
 **Worldwide currency support** · USD ($) by default. Choose from 165 ISO currency codes in the offline calculator or use a different code for each CSV cohort. Changing the currency changes formatting only. Enter all costs and revenue in the chosen unit. No exchange rates are fetched.
 
@@ -12,11 +12,21 @@ Built by **Ecomhelp**. If a skill helped you, [★ star the repository on GitHub
 
 [![Browse the skills demo, featuring an illustrated parcel filled with research, creative and analytics tools](docs/demo.jpg)](https://ecomhelp-dropshipping-skills.vercel.app/)
 
-Explore all 20 skills, switch between Claude Code and Codex prompts, and test shipping and returns in a USD case study. The demo combines advertised prices with editable fulfillment assumptions. No account or API key is required to explore it.
+Explore all 21 skills, switch between Claude Code and Codex prompts, and test shipping and returns in a USD case study. The demo combines advertised prices with editable fulfillment assumptions. No account or API key is required to explore it.
 
 **Run locally** — Extract the ZIP and open `demo/index.html` in your browser. Keep the [demo folder](demo) together. The page copies prompts for your AI agent. It does not execute them or access a store.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMagazaexpress%2Fdropshipping-skills%2Ftree%2Fmain%2Fdemo)
+
+### Build a six-section product landing page
+
+[![Preview of the $19.99 organizer landing page](docs/landing.jpg)](https://ecomhelp-dropshipping-skills.vercel.app/landing.html)
+
+[Open the $19.99 organizer example](https://ecomhelp-dropshipping-skills.vercel.app/landing.html) · [Read the skill](skills/dropycash-landing-page/SKILL.md) · [View the creative brief](skills/dropycash-landing-page/references/example.md)
+
+Use `/dropycash-landing-page` in Claude Code or `$dropycash-landing-page` in Codex. The skill adapts the DropyCash workflow for a standalone preview. It covers the offer, comparison, features, pack contents, usage with FAQ and a closing demonstration. Both calls to action lead to one simulated checkout. The sample uses fictional details and AI imagery. It takes no orders.
+
+For real seller drafts, [the connected guide](skills/dropycash-landing-page/references/connected.md) explains the separate plugin, language and native checkout requirements. Installing the skill alone does not grant access to DropyCash.
 
 ### Which campaign would you keep?
 
@@ -97,6 +107,7 @@ A “winning product” is a hypothesis to test. [Start with public sources](ski
 |---|---|
 | [unit-economics](skills/unit-economics/SKILL.md) | Calculate break-even acquisition cost and contribution for prepaid or cash-on-delivery orders, including returns. |
 | [offer-builder](skills/offer-builder/SKILL.md) | Design profitable ecommerce bundles, pricing tests, upsells and a concrete buyer promise. |
+| [dropycash-landing-page](skills/dropycash-landing-page/SKILL.md) | Create a mobile campaign with six visual scenes, FAQs and one COD checkout. |
 | [storefront-builder](skills/storefront-builder/SKILL.md) | Plan or audit a Shopify, WooCommerce or custom dropshipping storefront, product page and mobile checkout. |
 
 ### 03 · Ads and measurement

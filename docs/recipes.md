@@ -20,7 +20,7 @@ Attach [supplier rows](../templates/suppliers.csv) and a copy of the [cohort fil
 
 ## 3. I need the page and ads
 
-**ad-library-research → storefront-builder → ugc-ad-studio → one channel**
+**ad-library-research → storefront-builder → dropycash-landing-page → ugc-ad-studio → one channel**
 
 > Use only the approved sample measurements and assets. Identify repeated ad openings in the supplied library links. Produce a mobile product page, two original 15-second scripts and a single-variable experiment. List every unsupported claim you removed.
 
