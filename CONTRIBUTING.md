@@ -17,6 +17,6 @@ Update the index, skill count test and example prompts when adding a new skill. 
 
 ## Maintain the demo
 
-Run `python tools/build_demo.py` from the repository root after changing the skills or prompt index. Commit the updated `demo/library.js`. Keep the published examples English-only and exclude private catalog data. The landing page is static. To deploy it from an existing Vercel project, choose `demo` as the root directory with no build command.
+Run `python tools/build_demo.py` from the repository root after changing the skills or prompt index. Commit the updated `demo/library.js`. Keep the published demo in English with prices in US dollars and exclude private catalog data. The landing page is static. To deploy it from an existing Vercel project, choose `demo` as the root directory with no build command.
 
 The page uses Albert Sans under the [SIL Open Font License](demo/font-license.txt) and a GitHub mark from [Font Awesome Free](demo/icon-license.txt). The organizer image is an AI illustration.

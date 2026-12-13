@@ -80,7 +80,7 @@ form input{display:block;width:100%;font-size:20px;margin-top:6px}
 .reset{text-decoration:underline;margin-top:20px}
 #scenarios,#prices{gap:8px}
 #prices button,#scenarios button{border:1px solid}
-#prices button:after{content:" MAD"}
+
 .script ol{padding:0}
 .script li{grid-template-columns:120px 1fr}
 [hidden]{display:none!important}

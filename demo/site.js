@@ -76,7 +76,7 @@ all('[data-copy]').forEach(b=>{
 })
 let local=true
 const num=id=>$(id).valueAsNumber
-const money=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+' MAD'
+const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'})
 function calculate(){
   const refused=local?num('#refused'):0
   $('#lost').max=String(refused||0)
@@ -98,7 +98,7 @@ function calculate(){
 function setRoute(value){
   local=value==='local'
   $('#model').reset()
-  $('#fee').value=local?20:60
+  $('#fee').value=local?5:9
   all('[data-route]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.route===value))
   for(const s of ['local','platform']) all('.'+s).forEach(e=>{
     e.hidden=s!==value
@@ -116,5 +116,5 @@ all('[data-case]').forEach(b=>b.onclick=()=>{
   $('#lost').value=lost
   calculate()
 })
-all('#prices button').forEach(b=>b.onclick=()=>{$('#price').value=b.textContent;calculate()})
+all('#prices button').forEach(b=>b.onclick=()=>{$('#price').value=b.textContent.slice(1);calculate()})
 setRoute('local')

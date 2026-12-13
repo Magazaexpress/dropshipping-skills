@@ -10,7 +10,7 @@
 
 [![Browse the skills demo, featuring an illustrated parcel filled with research, creative and analytics tools](docs/demo.jpg)](demo/index.html)
 
-Explore all 20 skills, switch between Claude Code and Codex prompts, and change the delivery assumptions in the Casablanca case study. The demo uses a fixed research snapshot. No account or API key is required to explore it.
+Explore all 20 skills, switch between Claude Code and Codex prompts, and test shipping and returns in a USD case study. The demo combines advertised prices with editable fulfillment assumptions. No account or API key is required to explore it.
 
 **Run locally** — Extract the ZIP and open `demo/index.html` in your browser. Keep the [demo folder](demo) together. The page copies prompts for your AI agent. It does not execute them or access a store.
 
@@ -132,7 +132,7 @@ python skills/unit-economics/scripts/score.py examples/cohorts.csv --json
 python -m unittest discover -s tests -v
 ```
 
-The [calculation guide](skills/unit-economics/references/model.md) explains every field. Use one settled cohort per row. The CLI requires the currency code in each row, such as USD, EUR, MAD, INR or JPY. The calculator estimates contribution before overhead and taxes. It assumes fixed-price orders and full refunds. Keep real data in a private workspace.
+The [calculation guide](skills/unit-economics/references/model.md) explains every field. Use one settled cohort per row. The CLI requires the currency code in each row, such as USD, EUR, CAD, INR or JPY. The calculator estimates contribution before overhead and taxes. It assumes fixed-price orders and full refunds. Keep real data in a private workspace.
 
 ## Copyable resources
 
