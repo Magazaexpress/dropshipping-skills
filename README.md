@@ -1,5 +1,7 @@
 # Dropshipping Skills for Claude Code & Codex
 
+Built by **Ecomhelp**. If a skill helped you, [★ star the repository on GitHub](https://github.com/Magazaexpress/dropshipping-skills) to help other sellers discover it.
+
 **Find product ideas, check the numbers, draft ads and follow orders all the way to collected cash.** A collection of 20 open-source skills for ecommerce sellers working with prepaid and cash-on-delivery (COD) orders.
 
 [Download ZIP](https://github.com/Magazaexpress/dropshipping-skills/archive/refs/heads/main.zip) · [Install](#install) · [Browse skills](#skill-directory) · [20 prompts](docs/prompts.md) · [Full example](examples/launch.md) · [Contribute](CONTRIBUTING.md)

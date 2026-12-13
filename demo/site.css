@@ -28,6 +28,15 @@ header,footer{padding:30px 0}
 .brand,.gh,nav a,.btn{text-decoration:none;font-weight:600}
 .brand{font-size:24px;gap:10px}
 .gh{gap:9px}
+.star{border-radius:50px;padding:11px 19px;background:var(--blue);color:var(--milk);gap:10px;font-size:16px}
+.star img{filter:brightness(0) invert(1)}
+.star span[aria-hidden]{color:#ffdc7e;font-size:18px;line-height:1}
+.star:hover{background:#001e69;text-decoration:none}
+.star:focus-visible{outline-color:var(--blue)}
+.credit{margin-top:20px;font-size:16px}
+footer .credit{margin-top:8px}
+.support{display:flex;align-items:center;flex-wrap:wrap;gap:18px}
+@media(max-width:540px){header .suffix{display:none}header .star{padding:10px 12px}header.wrap{gap:10px}.support{gap:10px}}
 nav{gap:36px}
 nav a:hover,.gh:hover{text-decoration:underline}
 .mast,.story,.split{display:grid;align-items:center;grid-template-columns:1.05fr 1fr;gap:3%}
