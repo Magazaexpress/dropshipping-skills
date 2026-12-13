@@ -14,3 +14,9 @@ Start with one reproducible problem, for example a carrier charging a second del
 3. Document a tracking case where a prepaid refund and a COD refusal need different events.
 
 Update the index, skill count test and example prompts when adding a new skill. Check installation in a disposable project before opening a pull request.
+
+## Maintain the demo
+
+Run `python tools/build_demo.py` from the repository root after changing the skills or prompt index. Commit the updated `demo/library.js`. Keep the published examples English-only and exclude private catalog data. The landing page is static. To deploy it from an existing Vercel project, choose `demo` as the root directory with no build command.
+
+The page uses Albert Sans under the [SIL Open Font License](demo/font-license.txt) and a GitHub mark from [Font Awesome Free](demo/icon-license.txt). The organizer image is an AI illustration.

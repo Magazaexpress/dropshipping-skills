@@ -6,6 +6,16 @@
 
 **Worldwide currency support** · USD ($) by default. Choose from 165 ISO currency codes in the offline calculator or use a different code for each CSV cohort. Changing the currency changes formatting only. Enter all costs and revenue in the chosen unit. No exchange rates are fetched.
 
+## Interactive skills demo
+
+[![Browse the skills demo, featuring an illustrated parcel filled with research, creative and analytics tools](docs/demo.jpg)](demo/index.html)
+
+Explore all 20 skills, switch between Claude Code and Codex prompts, and change the delivery assumptions in the Casablanca case study. The demo uses a fixed research snapshot. No account or API key is required to explore it.
+
+**Run locally** — Extract the ZIP and open `demo/index.html` in your browser. Keep the [demo folder](demo) together. The page copies prompts for your AI agent. It does not execute them or access a store.
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMagazaexpress%2Fdropshipping-skills%2Ftree%2Fmain%2Fdemo)
+
 ### Which campaign would you keep?
 
 In this fictional USD example, 100 orders at $20 look like $2,000 in sales. Only 50 stay with buyers. After dispatch, failed delivery, returns, product costs, fees and ads, the campaign loses $290.

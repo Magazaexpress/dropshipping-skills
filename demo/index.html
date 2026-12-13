@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dropshipping Skills for Claude Code and Codex</title>
+<meta name="description" content="Explore 20 free ecommerce skills, copy a prompt and see how the tools compare five products in Casablanca.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="library.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<header class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="32" height="32" alt="">Dropshipping Skills</a>
+<nav><a href="#skills">Skills</a><a href="#example">Case study</a><a href="#install">Install</a></nav>
+<a class="gh" href="https://github.com/Magazaexpress/dropshipping-skills"><img src="github.svg" width="24" height="24" alt="">GitHub ↗</a></header>
+<main>
+<section class="wrap mast"><div><h1>Dropshipping<br>skills for AI.</h1>
+<p>Give Claude Code and Codex 20 open-source skills to find products, compare suppliers, plan ads and check margins after returns.</p>
+<div class="actions"><a class="btn" href="#skills">Explore all 20 skills <span>↓</span></a><a href="#install">Install the toolkit</a></div></div>
+<img class="art" width="600" height="568" src="parcel.svg" alt="An open shipping box packed with tools for research, advertising and profit analysis"></section>
+<section class="library" id="skills"><div class="wrap block">
+<div class="row"><h2>Skill library</h2><div class="agents"><button data-agent="claude" aria-pressed="true">Claude Code</button><button data-agent="codex" aria-pressed="false">Codex</button></div></div>
+<p>Choose your agent, open a skill and copy the prompt into your project after installation.</p>
+<div class="tools"><input type="search" placeholder="Search skills" aria-label="Search skills" id="search"><select id="category" aria-label="Filter by workflow"><option value="">All workflows</option></select><output id="count"></output></div>
+<div id="list"></div>
+<noscript>Turn on JavaScript for the interactive library or <a href="https://github.com/Magazaexpress/dropshipping-skills/tree/main/skills">browse all skills on GitHub</a>.</noscript>
+</div></section>
+<section class="wrap block" id="example">
+<div class="story"><div><h2>Would you sell this for 160 MAD?</h2>
+<p>We used the skills to screen five products for cash on delivery in Casablanca, Morocco. The rotating makeup organizer made the shortlist. The real question was how much we could spend to win an order.</p>
+<p class="small">Research snapshot from December 13, 2026. Prices are in Moroccan dirhams. The scenarios use public listings and hypothetical orders. No sales or ad results are claimed.</p>
+<a href="#numbers">Try the margin test ↓</a></div>
+<figure><img src="organizer.webp" width="1254" height="1254" loading="lazy" alt="Illustration of a three-tier clear rotating cosmetic organizer"><figcaption>AI illustration. Actual supplier models vary.</figcaption></figure></div>
+<h3>Product discovery</h3>
+<p><a href="#skill-winning-product-finder">Winning Product Finder</a> screened the candidates. <a href="#skill-competitor-map">Competitor Map</a> checked the alternatives a buyer could order. Listings are comparisons, not verified identical products.</p>
+<div class="market">
+<div><b>Rotating makeup organizer</b><a href="https://www.jumia.ma/generic-organiseur-de-maquillage-rotatif-a-360-degres-avec-etageres-reglables-64122518.html">139 MAD ↗</a><span>Investigate. A second <a href="https://www.jumia.ma/generic-maquillage-organisateur-360-rotatif-boite-de-rangement-salle-de-bain-cosmetique-34582801.html">Jumia listing</a> showed the same price. Both added 21 MAD for home delivery to Anfa.</span></div>
+<div><b>Mini rechargeable chopper</b><a href="https://www.jumia.ma/generic-mini-hachoir-electrique-sans-fil-rechargeable-67122376.html">79 MAD ↗</a><span>Compare first. Home delivery added 21 MAD. A <a href="https://doshift.ma/produit/mini-hachoir-electrique-pour-legumes-et-herbes/">different model</a> listed for 139 MAD. Check capacity and build quality.</span></div>
+<div><b>Pet treat dispenser</b><a href="https://petshopmaroc.com/produit/jouet-distributeur-de-friandises-interactif-et-amusant-pour-chat-et-chien">85 MAD ↗</a><span>Investigate. A <a href="https://babouti.ma/produit/distributeur-jouet-interactif-croquettes-pour-chat-et-chien-vert/">67 MAD alternative</a> puts pressure on the price. Verify the mechanism and kibble fit.</span></div>
+<div><b>Adjustable laptop stand</b><a href="https://www.jumia.ma/generic-support-reglable-et-pliable-en-aluminium-pour-pc-portable-et-tablette-68421884.html">27 MAD ↗</a><span>Pass at this price. The comparable offer cost 45 MAD delivered, below the platform fee alone.</span></div>
+<div><b>Six adhesive mirrors</b><span>Unverified</span><span>Hold. We could not confirm a matching pack with the same dimensions and finish.</span></div>
+</div>
+<h3>Supplier check</h3>
+<p><a href="#skill-supplier-check">Supplier Check</a> found an <a href="https://alicasa.ma/product/360-rotating-round-makeup-organizer?lang=fr">AliCasa wholesale listing</a> at 94 MAD each for 8–99 pieces, 91 MAD for 100–199 and 89 MAD for 200+. A single sample was 149 MAD. <a href="https://darnaequipement.com/fr/p/4922">Jumla Maroc</a> offered quotes for 1, 6 or 24+ units.</p>
+<p>Before buying, confirm stock, dimensions, packed weight and breakage coverage. Test whether the loaded organizer spins without wobbling. The wholesale listing requires inventory. Single-order fulfillment remains unconfirmed.</p>
+</section>
+<section id="numbers" class="calc"><div class="block wrap">
+<h2>What’s left for ads?</h2><p>Use the <a href="#skill-unit-economics">Unit Economics</a> method to compare two fulfillment routes. All inputs here use MAD.</p>
+<div class="switch"><button data-route="local" aria-pressed="true">Local wholesale</button><button data-route="platform" aria-pressed="false">DropyCash</button></div>
+<div class="split">
+<div><form id="model">
+<label>Selling price<input type="number" id="price" value="160" min="0" max="1000000" step="any" required></label>
+<label>Unit cost<input type="number" id="cost" value="94" min="0" max="1000000" step="any" required></label>
+<label class="local">Inbound freight for 8<input type="number" id="freight" value="50" min="0" max="1000000" step="any" required></label>
+<label>Fee per delivery<input type="number" id="fee" value="20" min="0" max="1000000" step="any" required></label>
+<label class="local">Refusals out of 8<input type="number" id="refused" value="0" min="0" max="8" required></label>
+<label class="local">Of those, unsellable<input type="number" id="lost" value="0" min="0" max="0" required></label>
+</form><button class="reset" type="button" id="reset">Reset example</button></div>
+<div aria-live="polite"><div id="amount"></div><b id="caption"></b><p id="explanation"></p><p class="small" id="formula"></p></div></div>
+<div class="local"><p>The eight-unit lot costs 752 MAD before at least 50 MAD inbound shipping. At <a href="https://www.cathedis.ma/fr/tarifs/">Cathedis’s same-city rate</a>, a delivery costs 20 MAD and refusals are free. Resellable returns retain their inventory value.</p>
+<div id="scenarios"><button data-case="0,0">All delivered</button><button data-case="2,0">Two refused, recovered</button><button data-case="2,2">Two refused, damaged</button></div></div>
+<div class="platform" hidden><p><a href="https://dropycash.com/en/pricing">DropyCash lists a 60 MAD fee</a> per delivered order. Enter your actual unit cost. The initial 94 MAD is a comparison input from AliCasa, not a DropyCash quote. This route excludes separate Cathedis charges.</p>
+<div id="prices"><button>149</button><button>169</button><button>199</button><button>229</button></div></div>
+<p class="small">Maximum spend before other costs. Allow for packaging, payment charges, tax, refunds and overhead. These calculations do not predict actual acquisition cost.</p>
+</div></section>
+<section class="wrap block script">
+<h2>A 15-second ad</h2>
+<p><a href="#skill-ugc-ad-studio">UGC Ad Studio</a> turns the product hypothesis into a shot list. Film the real sample before using this draft.</p>
+<ol><li><b>0–3s</b><span>Show a crowded vanity. “Where did that lipstick go?”</span></li><li><b>3–7s</b><span>Move the same products onto the organizer, keeping every item in frame.</span></li><li><b>7–12s</b><span>Spin the shelves and pick out the lipstick in one continuous shot.</span></li><li><b>12–15s</b><span>Show the organized vanity. “Check the dimensions before you order.”</span></li></ol>
+<h3>Why we held the ads</h3>
+<p>With two damaged refusals the example leaves only 4.75 MAD per placed order. Verify the sample and final shipping quote before committing a budget.</p>
+</section>
+<section id="install" class="library"><div class="wrap block"><h2>Install the skills</h2>
+<p>Open a terminal in your project folder. With Git and Python 3.9 or later, run these commands to preview and install all 20 skills for both agents.</p>
+<pre id="commands">git clone https://github.com/Magazaexpress/dropshipping-skills.git ../dropshipping-skills
+python ../dropshipping-skills/install.py --project . --dry-run
+python ../dropshipping-skills/install.py --project .</pre>
+<div class="actions"><button class="btn" data-copy="commands">Copy commands</button><a href="https://github.com/Magazaexpress/dropshipping-skills/archive/refs/heads/main.zip">Download ZIP ↓</a></div>
+<p>Review the dry run before the last command. The installer skips identical files and stops on conflicts. Open a fresh agent session and try a prompt from the <a href="#skills">skill library</a>.</p>
+<p class="small">The toolkit works with your agent’s available tools. It does not grant store access, send messages or launch ads on its own. Use anonymized inputs. The separate <a href="https://github.com/Magazaexpress/dropshipping-skills/blob/main/calculator.html">offline calculator</a> supports 165 currency codes.</p></div></section>
+</main>
+<footer class="wrap"><a href="#top" class="brand">Dropshipping Skills ↑</a><a class="gh" href="https://github.com/Magazaexpress/dropshipping-skills"><img src="github.svg" width="24" height="24" alt="">View on GitHub ↗</a></footer>
+</body></html>
