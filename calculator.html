@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dropshipping Skills • Order economics</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#102321;color:#f7f6ea;font:16px/1.4 "Segoe UI",system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:38px 5%}
+header,.line,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{font-weight:700;letter-spacing:.02em;font-size:19px}
+header span,small{font:600 13px Consolas,monospace;letter-spacing:.07em;text-transform:uppercase;color:#b4cfc6}
+b{color:#d2f879}
+h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.05em;line-height:1.06;margin:36px 0 12px}
+p{color:#bbcfc7;margin:0 0 24px}
+button,input{font:inherit;border:1px solid #57746b;background:#17332f;color:inherit;border-radius:8px;padding:10px 16px}
+button{cursor:pointer;font-weight:600}
+button:hover{border-color:#d2f879}
+button[aria-pressed=true]{background:#d2f879;color:#12261d;border-color:#d2f879}
+nav{justify-content:flex-start;margin-bottom:20px}
+section{background:#f4f2e8;border-radius:18px;color:#122724;padding:26px}
+section small{color:#456258}
+strong{font-size:clamp(32px,4.7vw,58px);letter-spacing:-.045em;display:block}
+#note{margin:0;color:#394f48;font-size:15px}
+#kept{font-size:20px;font-weight:600}
+#track{height:12px;border-radius:6px;margin:12px 0 22px;background:#dddbd0;overflow:hidden}
+#bar{background:#17826f;height:100%}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:20px;border-top:1px solid #c3cfc7}
+.metrics output{display:block;font-size:clamp(21px,2.5vw,32px);font-weight:650;letter-spacing:-.03em}
+form{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:24px 0}
+label{font-size:14px;color:#d9e2dd;min-width:0}
+input{width:100%;margin-top:6px;font-size:18px}
+h2{font-weight:600;font-size:22px;margin-top:32px}
+a{color:#d2f879}
+#alert{color:#ffb493}
+@media(max-width:740px){form,.metrics{grid-template-columns:repeat(2,1fr)}main{padding:22px 5%}section{padding:16px}button{font-size:14px;padding:9px}small{font-size:11px}}
+</style>
+<main>
+<header><div><b>◩</b> Dropshipping Skills</div><span>Claude Code + Codex</span></header>
+<h1>Is that 4× ROAS profitable?</h1>
+<p>Compare fictional campaigns or adjust the numbers below. All amounts in MAD.</p>
+<nav aria-label="Examples"></nav>
+<div role="alert" id="alert"></div>
+<section aria-live="polite">
+<div class="line"><div><small>Contribution after ads</small><strong></strong></div><div id="note"></div></div>
+<div id="kept"></div><div id="track"><div id="bar"></div></div>
+<div class="metrics">
+<div><small>Placed ROAS</small><output></output></div>
+<div><small>Kept ROAS</small><output></output></div>
+<div><small>Actual CPA</small><output></output></div>
+<div><small>Break-even CPA</small><output></output></div>
+</div>
+</section>
+<h2>Adjust your scenario</h2>
+<form></form>
+<p>Use settled orders with one fixed-price unit per order. Returned means refunded after delivery. Recovered counts both refused and returned units recovered at full value. Include payment and other variable fees once.</p>
+<p>Kept orders = delivered − returned. Variable costs include unrecovered product cost, outbound charges for every dispatch, reverse charges for failures and returns, and fees. Contribution excludes fixed overhead and tax. This quick estimate uses browser arithmetic. Use the Python calculator for decimal reporting.</p>
+<p><a href="skills/unit-economics/references/model.md">Model assumptions</a> · No uploads or saved inputs</p>
+</main>
+<script>
+const el = selector => document.querySelector(selector)
+const scenarios = {
+  'COD':[100,90,55,5,35,200,80,30,15,200,5000],
+  'Prepaid':[100,100,99,4,5,200,80,30,15,450,6250],
+  'COD downside':[100,90,45,5,44,200,80,30,15,200,5500]
+}
+const labels = ['Placed','Shipped','Delivered','Returned','Recovered','Selling price','Landed unit cost','Outbound / shipped','Reverse / failed or returned','Other fees (total)','Ad spend (total)']
+const inputs = labels.map((name,i)=>{
+  const label = document.createElement('label')
+  label.textContent = name
+  const input = document.createElement('input')
+  Object.assign(input,{type:'number',min:'0',max:'1000000000000',step:i<5?'1':'any',required:true})
+  label.append(input)
+  el('form').append(label)
+  return input
+})
+const money = n => n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})
+function calculate(selected){
+  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===selected)))
+  const [p,s,d,r,k,price,cost,out,back,fees,ads] = inputs.map(input=>input.valueAsNumber)
+  const kept = d-r
+  const invalid = !el('form').checkValidity() || p<1 || s>p || d>s || r>d || k>s-kept
+  el('section').hidden=invalid
+  el('#alert').textContent = invalid?'Check the numbers. Placed must be positive. Placed ≥ shipped ≥ delivered ≥ returned. Recovered cannot exceed shipped minus kept.':''
+  if(invalid) return
+  const sales = kept*price
+  const before = sales-(s-k)*cost-s*out-(s-kept)*back-fees
+  const result = before-ads
+  el('strong').textContent = (result<0?'−':result>0?'+':'')+money(Math.abs(result))+' MAD'
+  el('strong').style.color=result<0?'#b53e21':'#12644c'
+  el('#kept').textContent = kept+' of '+p+' orders kept'
+  el('#bar').style.width = kept/p*100+'%'
+  el('#note').textContent = 'Collected sales  '+money(sales)+' MAD'
+  const values=[ads?money(p*price/ads)+'×':'N/A',ads?money(sales/ads)+'×':'N/A',money(ads/p),money(before/p)]
+  document.querySelectorAll('output').forEach((o,i)=>o.value=values[i])
+}
+Object.entries(scenarios).forEach(([name,values])=>{
+  const button=document.createElement('button')
+  button.textContent=name
+  button.onclick=()=>{inputs.forEach((input,i)=>input.value=values[i]);calculate(name)}
+  el('nav').append(button)
+})
+el('form').oninput=()=>calculate('')
+el('form').onsubmit=event=>event.preventDefault()
+el('button').click()
+</script>
+</html>

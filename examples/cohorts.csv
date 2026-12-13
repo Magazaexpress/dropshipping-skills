@@ -1,0 +1,4 @@
+cohort,currency,placed,shipped,delivered,returned,recovered,price,unit_cost,outbound,reverse,fees,ads
+Pouch COD,MAD,100,90,55,5,35,200,80,30,15,200,5000
+Pouch prepaid,MAD,100,100,99,4,5,200,80,30,15,450,6250
+COD downside,MAD,100,90,45,5,44,200,80,30,15,200,5500
