@@ -1,10 +1,10 @@
 # Dropshipping Skills for Claude Code & Codex
 
-Built by **Ecomhelp**. If a skill helped you, [★ star the repository on GitHub](https://github.com/Magazaexpress/dropshipping-skills) to help other sellers discover it.
+Built by **Ecomhelp**. If a skill helped you, [★ star the repository on GitHub](https://github.com/ecomhelpclub-byte/dropshipping-skills) to help other sellers discover it.
 
 **Find product ideas, check the numbers, draft ads and follow orders all the way to collected cash.** A collection of 21 open-source skills for ecommerce sellers working with prepaid and cash-on-delivery (COD) orders.
 
-[**Live demo**](https://ecomhelp-dropshipping-skills.vercel.app/) · [Download ZIP](https://github.com/Magazaexpress/dropshipping-skills/archive/refs/heads/main.zip) · [Install](#install) · [Browse skills](#skill-directory) · [21 prompts](docs/prompts.md) · [Full example](examples/launch.md) · [Contribute](CONTRIBUTING.md)
+[**Live demo**](https://ecomhelp-dropshipping-skills.vercel.app/) · [Download ZIP](https://github.com/ecomhelpclub-byte/dropshipping-skills/archive/refs/heads/main.zip) · [Install](#install) · [Browse skills](#skill-directory) · [21 prompts](docs/prompts.md) · [Full example](examples/launch.md) · [Contribute](CONTRIBUTING.md)
 
 **Worldwide currency support** · USD ($) by default. Choose from 165 ISO currency codes in the offline calculator or use a different code for each CSV cohort. Changing the currency changes formatting only. Enter all costs and revenue in the chosen unit. No exchange rates are fetched.
 
@@ -16,7 +16,7 @@ Explore all 21 skills, switch between Claude Code and Codex prompts, and test sh
 
 **Run locally** — Extract the ZIP and open `demo/index.html` in your browser. Keep the [demo folder](demo) together. The page copies prompts for your AI agent. It does not execute them or access a store.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMagazaexpress%2Fdropshipping-skills%2Ftree%2Fmain%2Fdemo)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fecomhelpclub-byte%2Fdropshipping-skills%2Ftree%2Fmain%2Fdemo)
 
 ### Build a six-section product landing page
 
@@ -46,7 +46,7 @@ In this fictional USD example, 100 orders at $20 look like $2,000 in sales. Only
 Start in the root of an existing project where you want the skills. With Git and Python 3.9+ installed, run the following in Terminal or PowerShell. On Windows you can use `py` instead of `python`.
 
 ```sh
-git clone https://github.com/Magazaexpress/dropshipping-skills.git ../dropshipping-skills
+git clone https://github.com/ecomhelpclub-byte/dropshipping-skills.git ../dropshipping-skills
 python ../dropshipping-skills/install.py --project . --dry-run
 python ../dropshipping-skills/install.py --project .
 ```

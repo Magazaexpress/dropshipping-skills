@@ -2,7 +2,7 @@ const $ = s => document.querySelector(s)
 const all = s => [...document.querySelectorAll(s)]
 const groups = ['Launch planning','Product research','Pricing and store','Ads and tracking','Operations']
 let agent='claude'
-const repo='https://github.com/Magazaexpress/dropshipping-skills'
+const repo='https://github.com/ecomhelpclub-byte/dropshipping-skills'
 const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 for(const g of groups) $('#category').add(new Option(g,g))
 for(const [i,item] of library.entries()){

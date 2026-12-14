@@ -1,6 +1,6 @@
 # Reproduce the dog seat extender demo
 
-[Open the English example](https://ecomhelp-dropshipping-skills.vercel.app/landing.html) · [View the source](https://github.com/Magazaexpress/dropshipping-skills/blob/main/demo/landing.html)
+[Open the English example](https://ecomhelp-dropshipping-skills.vercel.app/landing.html) · [View the source](https://github.com/ecomhelpclub-byte/dropshipping-skills/blob/main/demo/landing.html)
 
 ## Fictional brief
 
